@@ -40,7 +40,7 @@ export default async function NewsPage() {
       <h1 className="text-4xl font-extrabold tracking-tight">News</h1>
       <p className="mt-4 text-white/60">
         Patch notes, announcements, and everything else shipping in Focus,
-        the same feed you see in Focus Online itself.
+        the same feed you see in Focus: ECG Online itself.
       </p>
 
       {error && (

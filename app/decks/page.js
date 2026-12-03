@@ -16,7 +16,7 @@ const DECK_FEATURES = [
     href: "/decks/mine",
     title: "My Decks",
     description:
-      "Decks you've saved to your account: the same list Focus Online's own Deck Library reads, since both share one account.",
+      "Decks you've saved to your account: the same list Focus: ECG Online's own Deck Library reads, since both share one account.",
   },
   {
     href: "/decks/community",
@@ -38,7 +38,7 @@ export default function DecksHub() {
       <h1 className="text-4xl font-extrabold tracking-tight">Build once. Play anywhere.</h1>
       <p className="mt-4 max-w-xl text-white/60">
         A deck builder that runs on the same card database and account
-        system as Focus Online, so a deck you build here shows up in the
+        system as Focus: ECG Online, so a deck you build here shows up in the
         app too. Sign in with your Focus account to get started.
       </p>
 

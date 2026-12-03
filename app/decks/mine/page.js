@@ -13,7 +13,7 @@ export default function MyDecks() {
         <div>
           <h1 className="text-4xl font-extrabold tracking-tight">My Decks</h1>
           <p className="mt-2 text-white/60">
-            One account, one deck list: the same one Focus Online&rsquo;s
+            One account, one deck list: the same one Focus: ECG Online&rsquo;s
             own Deck Library reads.
           </p>
         </div>
