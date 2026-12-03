@@ -42,16 +42,16 @@ export default async function ShopPage() {
     <div className="mx-auto w-full max-w-5xl px-6 py-20">
       <h1 className="text-4xl font-extrabold tracking-tight">Shop</h1>
       <p className="mt-4 max-w-xl text-white/60">
-        One catalog, two ways to play: digital goods for Focus Online today,
+        One catalog, two ways to play: digital goods for Focus: ECG Online today,
         with Paper Focus, the physical card game, on the way.
       </p>
 
       {/* ---------------------------------------------------------------
-          Focus Online (Digital) — the real, live catalog.
+          Focus: ECG Online (Digital): the real, live catalog.
       --------------------------------------------------------------- */}
       <section id="digital" className="mt-14 scroll-mt-24">
         <div className="flex items-center gap-3">
-          <h2 className="text-2xl font-bold">Focus Online</h2>
+          <h2 className="text-2xl font-bold">Focus: ECG Online</h2>
           <span className="rounded-full border border-cyan-400/40 px-2.5 py-0.5 text-xs font-semibold tracking-wide text-cyan-300">
             DIGITAL
           </span>
@@ -130,7 +130,7 @@ export default async function ShopPage() {
           </span>
           <p className="mt-4 text-white/60">
             Build once. Play anywhere. Paper Focus will bring the exact same
-            cards, Leaders, and Elements from Focus Online to the table, so
+            cards, Leaders, and Elements from Focus: ECG Online to the table, so
             any deck you build works in both places. Nothing is purchasable
             here yet.
           </p>

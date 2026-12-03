@@ -109,14 +109,14 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Focus Online / Paper Focus */}
+      {/* Focus: ECG Online / Paper Focus */}
       <section className="mx-auto w-full max-w-6xl px-6 py-24">
         <div className="grid gap-6 lg:grid-cols-2">
           <div className="hud-cut border border-cyan-400/20 bg-white/[0.03] p-8">
             <span className="hud-cut-sm inline-block border border-cyan-400/30 px-3 py-1 text-xs font-semibold tracking-wide text-cyan-300">
               NOW LIVE
             </span>
-            <h2 className="mt-4 text-2xl font-bold">Focus Online</h2>
+            <h2 className="mt-4 text-2xl font-bold">Focus: ECG Online</h2>
             <p className="mt-2 text-sm text-white/60">
               Compete in fast-paced strategic battles, right in your browser.
             </p>

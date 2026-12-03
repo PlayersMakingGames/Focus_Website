@@ -13,7 +13,7 @@ const NAV_GROUPS = [
   {
     label: "Game",
     items: [
-      { href: ALPHA_SIGNUP_URL, label: "Play Focus Online", external: true },
+      { href: ALPHA_SIGNUP_URL, label: "Play Focus: ECG Online", external: true },
       { href: "/how-to-play", label: "How to Play" },
     ],
   },
@@ -36,7 +36,7 @@ const NAV_GROUPS = [
   {
     label: "Shop",
     items: [
-      { href: "/shop#digital", label: "Focus Online (Digital)" },
+      { href: "/shop#digital", label: "Focus: ECG Online (Digital)" },
       { href: "/shop#paper", label: "Paper Focus (Physical)" },
     ],
   },
